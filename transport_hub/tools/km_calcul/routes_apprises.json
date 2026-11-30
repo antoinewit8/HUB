@@ -243,5 +243,19 @@
     "source": "carte_manuelle",
     "date": "2026-09-22",
     "confiance": 1
+  },
+  {
+    "origine": "ASPACH (D 71546)",
+    "destination": "LE QUESNOY (F 59530)",
+    "waypoints": [
+      "49.300402, 6.374815",
+      "49.464677, 5.848324",
+      "49.452461, 5.512707",
+      "49.720997, 4.861775"
+    ],
+    "km_reference": 583.2,
+    "source": "carte_manuelle",
+    "date": "2026-11-30",
+    "confiance": 1
   }
 ]
